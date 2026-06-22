@@ -7,3 +7,4 @@ The project is in 2 parts.
 3. MiniFun Interpreter
    MiniFun is a simple functional language
 
+More information in the pdf
